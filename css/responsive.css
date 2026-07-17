@@ -1,0 +1,624 @@
+
+/* header */
+@media (max-width: 768px) {
+
+
+  
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    display: none;
+  }
+
+  .nav.active {
+    display: block;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .menu-toggle {
+    display: bloc;
+  }
+
+  .lang {
+    display: none;
+  }
+
+  .three-columns {
+    flex-direction: column;
+  }
+
+.banner-image {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .banner-main,
+  .banner-main-bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .banner-main h1,
+  .banner-main-bottom h1 {
+    font-size: 48px;
+  }
+
+  .hero-subtitle {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .banner-top-text-box .stat-badge {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+ .three-columns {
+    flex-direction: column;
+  }
+
+  .column {
+    padding: 25px;
+  }
+
+  .abt-head h3 {
+    font-size: 36px;
+  }
+
+.head-123 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .advantages-wrap {
+    width: 100%;
+    padding: 0 20px;
+  }
+  .advantage-sect{
+    display: none;
+  }
+
+    .container-footer {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-col h4 {
+    font-size: 17px;
+  }
+
+  .newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+
+  .footer-contact {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-site {
+    padding: 60px 20px 40px;
+    background-position:
+      left top,
+      right bottom,
+      center;
+  }
+
+  .newsletter-form input {
+    width: fit-content;
+}
+.banner .container {
+   width: fit-content;
+}
+
+.about-banner .container {
+ width: fit-content;
+  }
+
+ .banner-sect h2 {
+    font-size: 44px;
+    text-align: center;
+    padding: 140px 20px 0;
+  }
+
+  .banner-sect p {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .cnt-right-left {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cnt-right-left img {
+    max-width: 80%;
+  }
+
+  .cnt-right-left h2 {
+    font-size: 36px;
+    padding: 20px;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+  .contact-info {
+    margin-top: 40px;
+  }
+
+  .contact-form {
+    margin-top: 40px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+.lang-dropdown {
+   
+    display: none;
+}
+
+
+
+  /* Header */
+  .menu-toggle {
+    display: block;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #0b0b2d;
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .nav a {
+    color: #fff;
+    font-size: 18px;
+  }
+
+  /* About banner */
+  .about-banner .container {
+    height: 340px;
+    border-radius: 28px;
+  }
+
+  .banner-about h2 {
+    font-size: 42px;
+    padding-left: 24px;
+  }
+
+  .banner-about p {
+    text-align: left;
+    padding: 0 24px;
+    margin-top: 20px;
+  }
+
+  /* Story heading image section */
+  .story-sect1 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .story-sect1 h2 {
+    font-size: 34px;
+    text-align: left;
+    padding: 0 24px;
+  }
+
+  /* Story content */
+  .story-pg {
+    flex-direction: column;
+    padding: 0 24px;
+  }
+
+  .story-pg .left-side p {
+    margin-top: 0;
+  }
+
+  /* Why Nexus */
+  .left-right {
+    flex-direction: column;
+  }
+
+  /* Mission Vision */
+  .mission-vision {
+    flex-direction: column;
+  }
+
+  .mission-content {
+    position: static;
+    margin-top: -40px;
+  }
+
+
+
+
+}
+
+
+
+@media (max-width: 1024px) {
+  .logo{
+    margin-right: 0px;
+  }
+  .nav a{
+    font-size: 11px;
+  }
+
+ .banner-image {
+    height: 600px;
+  }
+
+  .banner-main h1,
+  .banner-main-bottom h1 {
+    font-size: 70px;
+  }
+
+
+ .three-columns {
+    gap: 15px;
+  }
+ .head-123 {
+    justify-content: center;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .head-123 h3 {
+    font-size: 42px;
+  }
+
+  .advantages-wrap {
+    width: 100%;
+    padding: 0 30px;
+  }
+
+  .solutions {
+    margin-left: 0;
+  }
+
+  .solutions .container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .slides {
+    flex-wrap: wrap;
+  }
+
+  .slide1 {
+    width: 48%;
+  }
+
+
+ .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+ .industries .container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .industries-head {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .industries-head2 h2,
+  .industries-head2 p {
+    text-align: left;
+  }
+
+  .industries-head2 h2 span {
+    padding-right: 0;
+  }
+
+  .industries-card .card-wrap {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container-footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .footer-contact {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer-line {
+    margin: 0 20px;
+  }
+
+  .footer-site {
+    background-size:
+      auto 60%,
+      auto 60%,
+      cover;
+  }
+
+
+  
+  .banner .container {
+    width: 100%;
+    height: 420px;
+    border-radius: 30px;
+  }
+
+  .banner-sect h2 {
+    font-size: 56px;
+    padding-left: 40px;
+    padding-top: 160px;
+  }
+
+  .banner-sect p {
+    font-size: 16px;
+    padding-right: 40px;
+    margin-top: 80px;
+  }
+
+  .cnt-right-left {
+    padding: 0 20px;
+  }
+
+  .cnt-right-left h2 {
+    font-size: 40px;
+  }
+
+  .contact-info {
+    width: 100%;
+    margin-top: 120px;
+  }
+
+  button {
+    margin: 0 auto;
+    display: block;
+  }
+
+/* Container */
+  .container,
+  .site-header .container {
+    padding: 0 24px;
+  }
+
+  /* Header */
+  .header-right {
+    gap: 40px;
+  }
+
+  /* Banner */
+  .about-banner .container {
+    height: 420px;
+  }
+
+  .banner-about h2 {
+    font-size: 52px;
+    padding-top: 170px;
+  }
+
+  .banner-about p {
+    font-size: 16px;
+    margin-top: 60px;
+  }
+
+  /* Story section */
+  .story-pg {
+    gap: 20px;
+  }
+
+  /* Team slider */
+  .team-card img {
+    height: 300px;
+  }
+
+  /* Awards */
+  .awards-wrap {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .award-card {
+    width: 220px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width: 425px) {
+
+.section-va
+
+  
+
+   section {
+    margin-top: 60px;
+  }
+
+  /* Banner */
+  .about-banner .container {
+    height: 260px;
+    border-radius: 20px;
+  }
+
+  .banner-about h2 {
+    font-size: 30px;
+    padding: 120px 16px 0;
+  }
+
+  .banner-about p {
+    font-size: 14px;
+    padding: 0 16px;
+  }
+
+  /* Story */
+  .story-sect1 img {
+    width: 120px;
+  }
+
+  .story-sect1 h2 {
+    font-size: 24px;
+  }
+
+  .story-pg {
+    padding: 0 16px;
+  }
+
+  /* Team slider */
+  .team-card img {
+    height: 240px;
+  }
+
+  .team-nav button {
+    font-size: 14px;
+  }
+
+  /* Awards */
+  .award-card {
+    width: 100%;
+  }
+
+  /* Services */
+  .three-columns {
+    flex-direction: column;
+  }
+
+  .column {
+    min-height: auto;
+    padding: 30px 20px;
+  }
+
+  .footer-site {
+    padding: 50px 16px 30px;
+    border-radius: 40px 40px 0 0;
+
+    background:
+      linear-gradient(
+        103deg,
+        rgba(34, 193, 195, 1) 0%,
+        rgba(1, 0, 105, 1) 100%
+      );
+  }
+
+  .footer-logo {
+    width: 100px;
+  }
+
+  .footer-col ul li a,
+  .footer-about p,
+  .footer-bottom,
+  .footer-contact span {
+    font-size: 13px;
+  }
+
+  .footer-social {
+    gap: 12px;
+  }
+
+  .footer-bottom {
+    gap: 15px;
+  }
+
+  .footer-line {
+    margin: 0 16px;
+  }
+
+
+ 
+
+ .banner-sect h2 {
+    font-size: 30px;
+    color: #ffffff;
+    font-weight: 600;
+    padding-left: 36px;
+    padding-top: 215px;
+}
+
+  .banner-sect p {
+    font-size: 14px;
+  }
+
+  .section-cnt {
+    margin-top: 60px;
+  }
+
+  .cnt-right-left h2 {
+    font-size: 28px;
+  }
+
+  .contact-info {
+    padding: 25px;
+    font-size: 15px;
+  }
+
+  .contact-form {
+    padding: 25px 20px;
+  }
+
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    margin: 0;
+  }
+
+
+  
+}
+
